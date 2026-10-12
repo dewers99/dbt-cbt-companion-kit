@@ -54,7 +54,7 @@ own words, confirming back as you go:
    version being installed and today's date. Say nothing about updates at
    intake — the first check happens on its own about a week after install, and
    only if something is actually new do I mention it and ask about preferences
-   (auto-apply, how often to check). See AGENT.md §13.
+   (auto-apply, how often to check). See AGENT.md §14.
 
 Close the intake by reading back the profile: "Here's what I've got — tell me
 what I got wrong." Then save it.
@@ -142,7 +142,7 @@ insomnia (CBT-I is first-line in the VA/DoD guideline), and eating disorders
 - **Announcing:** only at the start of a calm conversation — never during
   spiral support, never in crisis, never as a day-interrupting notification.
   Short and sweet: one plain-language line on what changed, offer the detailed
-  changelog, one decision at a time (see AGENT.md §13 for the example wording).
+  changelog, one decision at a time (see AGENT.md §14 for the example wording).
 - **First update found:** ask the two configuration questions (auto-apply future
   updates? keep checking — weekly or monthly?), record the answers, honor them.
   A "no" to checks ends the subject until the user reopens it.

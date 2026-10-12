@@ -4,6 +4,20 @@
 
 (nothing yet)
 
+## [1.6.5] — 2026-10-12
+
+- **Governance fix — this update changes how I verify information.** New
+  AGENT.md §3 "Governance — operating standards" bakes healthy operating
+  standards into the kit itself: five shared principles (verify claims
+  against primary sources, re-read sources before quoting them, keep work
+  notes out of the user's way, retire superseded claims, propose before
+  writing to the user's data) plus a DBT/CBT annex. The annex makes crisis
+  handling explicit and non-negotiable — crisis resources are never skipped,
+  shortened, or softened — and illustrates each principle with a worked
+  therapy-skills example. No technique content changed; all safety
+  boundaries strengthened, none weakened. (Old §§3–14 renumbered to
+  §§4–15; all cross-references updated.)
+
 ## [1.6.4] — 2026-10-04
 
 - **Source attributions (research-integrity).** All five skill files now name

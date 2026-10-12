@@ -15,7 +15,7 @@ pick one skill, anchor in faith, and plan the next step.
   "I can't handle this" / "everything is ruined."
 - Intensity is high but there is **no mention of self-harm or suicide**.
   (Any self-harm/suicidal content → stop this protocol immediately and follow the
-  escalation protocol in AGENT.md §8.)
+  escalation protocol in AGENT.md §9.)
 
 ## Sources
 This protocol sequences tools from two traditions. The DBT skills (paced
