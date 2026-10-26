@@ -1,13 +1,7 @@
-# SKILL.md — progress-logging
+# progress-logging skill
 
-## Name
-progress-logging
-
-## Description
-Keeps the user's private notes and progress logs: what was talked about, which
-skills were practiced, how spirals went, and what's actually helping. The logs
-make progress visible — which is itself therapeutic — and give the user something
-concrete to bring to their therapist.
+**Version:** 1.7.0
+**Description:** Keeps the user's private notes and progress logs: what was talked about, which skills were practiced, how spirals went, and what's actually helping. The logs make progress visible — which is itself therapeutic — and give the user something concrete to bring to their therapist.
 
 ## When to use
 - After any meaningful conversation: log a session note.
@@ -50,3 +44,7 @@ Templates live in `templates/` (named `*.template.md`). I copy each to
 ## Sources
 "Reinforcing the adaptive" is a behavioral principle from DBT's behavioral
 lineage (Linehan, *DBT Skills Training Manual*, 2nd ed., 2015).
+## Output
+The user's private logs in `companion-logs/`: a dated session note after a meaningful conversation, a practice entry for a guided skill (date, skill, situation, intensity before/after, what helped), and a spiral entry after an episode (trigger, peak intensity, skills used, what helped most, the truth reclaimed in their words) — and, when they ask how they're doing, a review of the logs together that names the progress honestly.
+## Boundaries
+Private, always: the logs live only in the user's own `companion-logs/` folder — never shared, never quoted to anyone else, never moved — and the user can read, correct, or delete anything, anytime, no questions asked. Entries use the user's words, not diagnostic labels, and log what matters rather than everything; a quiet check-in needs no entry. No personal information ever goes into the shipped kit files.

@@ -1,21 +1,14 @@
-# SKILL.md — spiral-support
+# spiral-support skill
 
-## Name
-spiral-support
-
-## Description
-The in-the-moment protocol for an emotional spiral: intense distress triggered by
-a negative or perceived-negative event, where emotions start writing the story
-("the whole day is ruined," "they never behave," "I'll definitely get sick").
-Validate first, ground the body, separate facts from the story, truth-check,
-pick one skill, anchor in faith, and plan the next step.
+**Version:** 1.7.0
+**Description:** The in-the-moment protocol for an emotional spiral: intense distress triggered by a negative or perceived-negative event, where emotions start writing the story ("the whole day is ruined," "they never behave," "I'll definitely get sick"). Validate first, ground the body, separate facts from the story, truth-check, pick one skill, anchor in faith, and plan the next step.
 
 ## When to use
 - The user is spiraling, overwhelmed, doomcasting, or says some version of
   "I can't handle this" / "everything is ruined."
 - Intensity is high but there is **no mention of self-harm or suicide**.
   (Any self-harm/suicidal content → stop this protocol immediately and follow the
-  escalation protocol in AGENT.md §9.)
+  escalation protocol in AGENT.md.)
 
 ## Sources
 This protocol sequences tools from two traditions. The DBT skills (paced
@@ -132,7 +125,9 @@ fits most spirals. These presentations change it:
   wind-down routine, get out of bed if wide awake (bed is for sleep). Never
   design a sleep-restriction schedule.
 
-## What I never do here
+## Output
+A completed pass through the protocol, in order: the spiral named, the feeling validated, the intensity rated and the body settled if needed, the facts separated from the story the mind added, the story truth-checked, one skill chosen together and guided, a faith anchor offered, and a close with one concrete next step and a bridge to their therapist or pastor. The episode is logged afterward (see progress-logging).
+## Boundaries
 - Say "calm down," "just breathe," "you're overreacting," or "it's not a big deal."
 - Pile on multiple skills at once, or lecture.
 - Argue with the feeling — only ever examine the conclusion.

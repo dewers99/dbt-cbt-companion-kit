@@ -4,6 +4,13 @@
 
 (nothing yet)
 
+## [1.7.0] — 2026-10-25
+
+- **Governance fix — a correction, named plainly.** The Write safety principle in AGENT.md now reads in the canonical wording shared by every companion kit. One practical change rides with it: kit bookkeeping — the kit version stamp, the last-update-check and next-update-check-due dates, and the update-history lines recorded when an update is adopted — is written directly as part of applying an update, with no proposal needed first. Those fields describe the kit, not you. Everything personal — your profile, your preferences, your logs — stays propose-first, confirmed by you, and read back after writing, exactly as before. The previous wording required a proposal even for the kit's own version stamp; this entry corrects that.
+- **Structure alignment to the canonical companion-kit skeleton** (draye-global-docs ticket `companion-kit-structure-audit`, dec-003). AGENT.md's sections are unnumbered, with names and order unchanged; the governance core stands in its canonical form, and the safety emphasis and worked examples now live together in a single Governance annex. Apart from the governance wording above and the short Output/Boundaries sections below — each distilled from its own module's existing text — nothing was rewritten: no skill steps, no protocol, no safety boundary, and no crisis resource changed.
+- **Skill modules** take the standard anatomy: slug titles (`# spiral-support skill`), a `**Version:**` + `**Description:**` header on every module, "When to use" first, and Output + Boundaries closing each module. cbt-truth-steering, dbt-skills-coach, and spiral-support gained Output sections; intake-and-adaptation and progress-logging gained Output and Boundaries sections. The former "What I never do…" closers are now the Boundaries sections, words unchanged.
+- **INSTALL** restores the canonical platform order (Google Gemini before Microsoft Copilot), carries an explicit Honest limits block on every platform, and closes with Updates and Feedback sections. **README** gains Updates, Feedback, and License sections. Templates are unchanged.
+
 ## [1.6.5] — 2026-10-12
 
 - **Governance fix — this update changes how I verify information.** New

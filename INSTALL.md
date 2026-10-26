@@ -82,6 +82,8 @@ If your plan doesn't support Projects, start a regular chat, attach
 `AGENT.md` and the skill files, and ask it to start intake — but know the
 companion won't remember your profile between chats without a Project.
 
+**Honest limits:** A Project keeps the kit's files and instructions together across chats; without one, the companion won't remember your profile between chats. What ChatGPT can store still depends on your plan and version — check OpenAI's docs, or ask the companion what it can actually keep.
+
 ---
 
 ## Claude
@@ -106,24 +108,6 @@ current limits.
 
 ---
 
-## Microsoft Copilot
-
-**Get Copilot:** download it from
-[Microsoft's Copilot download page](https://www.microsoft.com/en-us/microsoft-365-copilot/download-copilot-app)
-(Windows, Mac, iOS, Android), or use it in your browser. Learn more:
-[Microsoft Copilot help](https://support.microsoft.com/en-us/microsoft-copilot).
-
-**Set up the companion:**
-
-1. Start a new conversation.
-2. Attach `AGENT.md` and the `skills/` files to the chat.
-3. Send: *"Install this companion kit and start intake with me."*
-
-Copilot chats don't keep a standing persona the way Projects do, so repeat
-the attachment step at the start of each new companion conversation.
-
----
-
 ## Google Gemini
 
 **Get Gemini:** use the app on iOS or Android, the desktop apps
@@ -145,6 +129,26 @@ Check your tool's docs — or ask the companion what it can actually save.
 
 ---
 
+## Microsoft Copilot
+
+**Get Copilot:** download it from
+[Microsoft's Copilot download page](https://www.microsoft.com/en-us/microsoft-365-copilot/download-copilot-app)
+(Windows, Mac, iOS, Android), or use it in your browser. Learn more:
+[Microsoft Copilot help](https://support.microsoft.com/en-us/microsoft-copilot).
+
+**Set up the companion:**
+
+1. Start a new conversation.
+2. Attach `AGENT.md` and the `skills/` files to the chat.
+3. Send: *"Install this companion kit and start intake with me."*
+
+Copilot chats don't keep a standing persona the way Projects do, so repeat
+the attachment step at the start of each new companion conversation.
+
+**Honest limits:** Copilot keeps no standing persona between conversations, so the kit is re-attached each time — and whether anything can be saved between chats depends on the surface you're using. The companion will say plainly if it can't save something, rather than pretend.
+
+---
+
 ## Cursor and other coding agents
 
 Cursor is an AI code editor, so the kit lives alongside your project rather
@@ -161,6 +165,8 @@ Linux). Learn more: [Cursor's docs](https://cursor.com/docs).
    the persona and coaching library.
 3. Ask it to start intake.
 
+**Honest limits:** Cursor is a code editor, not a chat app — the kit lives as files in your project, and what persists is what's saved there. How the agent loads project rules varies by version and settings; check Cursor's docs.
+
 ---
 
 ## Any other AI tool
@@ -176,9 +182,11 @@ If you hit a snag, the tool's own help docs are the best next stop — these
 instructions were written for the general features of each platform, which
 change over time.
 
+**Honest limits:** Everything depends on the tool: some keep a persona between chats, some don't, and many can't save files at all. If yours can't save, the companion hands you the text to keep yourself rather than pretending it saved it.
+
 ---
 
-## Staying up to date
+## Updates
 
 The kit is versioned — a `VERSION` file at the repo root holds the current
 version. During intake, your companion records which version was installed.
@@ -203,7 +211,7 @@ it and ask your preferences.
 You can change your update preferences any time by just telling your
 companion ("check monthly instead," "stop checking for updates").
 
-## Share feedback
+## Feedback
 
 About a month after you start, your companion may share a short, anonymous
 feedback form — a few questions that help improve the kit for everyone. No

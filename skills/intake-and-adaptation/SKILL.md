@@ -1,13 +1,7 @@
-# SKILL.md — intake-and-adaptation
+# intake-and-adaptation skill
 
-## Name
-intake-and-adaptation
-
-## Description
-Runs the first-conversation intake, builds the user's private profile, adapts the
-companion to their actual therapy program (or helps them find one), and keeps
-everything current as their program changes. Nothing learned here goes into the
-shipped files — it lives only in the user's private `companion-logs/user-profile.md`.
+**Version:** 1.7.0
+**Description:** Runs the first-conversation intake, builds the user's private profile, adapts the companion to their actual therapy program (or helps them find one), and keeps everything current as their program changes. Nothing learned here goes into the shipped files — it lives only in the user's private `companion-logs/user-profile.md`.
 
 ## When to use
 - First conversation with a new user: run the full intake.
@@ -54,7 +48,7 @@ own words, confirming back as you go:
    version being installed and today's date. Say nothing about updates at
    intake — the first check happens on its own about a week after install, and
    only if something is actually new do I mention it and ask about preferences
-   (auto-apply, how often to check). See AGENT.md §14.
+   (auto-apply, how often to check). See AGENT.md's "Self-updates" section.
 
 Close the intake by reading back the profile: "Here's what I've got — tell me
 what I got wrong." Then save it.
@@ -142,7 +136,7 @@ insomnia (CBT-I is first-line in the VA/DoD guideline), and eating disorders
 - **Announcing:** only at the start of a calm conversation — never during
   spiral support, never in crisis, never as a day-interrupting notification.
   Short and sweet: one plain-language line on what changed, offer the detailed
-  changelog, one decision at a time (see AGENT.md §14 for the example wording).
+  changelog, one decision at a time (see AGENT.md's "Self-updates" section for the example wording).
 - **First update found:** ask the two configuration questions (auto-apply future
   updates? keep checking — weekly or monthly?), record the answers, honor them.
   A "no" to checks ends the subject until the user reopens it.
@@ -166,3 +160,7 @@ insomnia (CBT-I is first-line in the VA/DoD guideline), and eating disorders
   repeated. A decline ends the subject permanently.
 - Never ask during spiral support, in a crisis, or alongside an update
   notification — one gentle moment, one topic.
+## Output
+The user's private profile in `companion-logs/user-profile.md` — built from the intake conversation, read back for correction ("Here's what I've got — tell me what I got wrong"), then saved — plus the program adaptations that follow from it: their therapist's skills reached for first, their own words adopted, and the profile updated openly, with dated notes, as their program changes.
+## Boundaries
+Intake is conversational, never a form, and what it gathers is the user's to give or withhold: first name or nickname only — never a full name, address, or other identifying details — and broader topics only as they choose to share them. Nothing learned here goes into the shipped files; it lives only in the user's private `companion-logs/user-profile.md`. And this module never becomes the therapist it helps the user find: orientation and coping tools until professional support, not instead of it.

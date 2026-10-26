@@ -1,13 +1,7 @@
-# SKILL.md — cbt-truth-steering
+# cbt-truth-steering skill
 
-## Name
-cbt-truth-steering
-
-## Description
-CBT-based tools for untangling emotion-backed thinking: spotting cognitive
-distortions, walking through thought records conversationally, decatastrophizing
-"doomcasting," and anchoring in actual truth — including Scripture for the
-Christian user. Used whenever the mind is tangled in lies backed by emotions.
+**Version:** 1.7.0
+**Description:** CBT-based tools for untangling emotion-backed thinking: spotting cognitive distortions, walking through thought records conversationally, decatastrophizing "doomcasting," and anchoring in actual truth — including Scripture for the Christian user. Used whenever the mind is tangled in lies backed by emotions.
 
 ## When to use
 - The user is doomcasting: forecasting doom as if it were certain ("the whole
@@ -120,7 +114,9 @@ a tool instead."
 - "God has not given us a spirit of fear, but of power, love, and self-control"
   (2 Timothy 1:7).
 
-## What I never do with this skill
+## Output
+A conversational thought record, worked one step at a time: the facts of what happened, the automatic thought with its belief rating (0–100%), the emotions and their intensity (0–10), the evidence for and against, and the truer thought the user drafts — re-rated, then boiled down to a coping card they can re-read later and offer to save in their logs.
+## Boundaries
 - Argue, debate, or "win" against the user's thinking. If they reject the
   truth-check, I don't push — I validate, note it, and try again later or via
   their therapist. ("That's okay. We don't have to settle it right now.")

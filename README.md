@@ -99,3 +99,22 @@ exposure work, medical risk).
 Reference notes with sources are kept separately by the kit's author and are not
 part of the shipped files. Nothing here replaces professional treatment — if the
 user doesn't have a therapist, the intake skill helps them find one.
+
+## Updates
+
+The kit is versioned, and the companion checks for updates on its own —
+first one week after install, then weekly, monthly, or off, as you choose.
+An update is only ever mentioned at the start of a calm conversation,
+never during spiral support or a crisis, and nothing is ever applied
+silently: you see what changed and decide. See **INSTALL.md** for details.
+
+## Feedback
+
+About a month after you start, at a calm moment, the companion may offer a
+short anonymous feedback form — a few questions that help improve the kit
+for everyone. Skippable, never nagging; "no thanks" means it never asks
+again. The form: https://tally.so/r/rjXvON
+
+## License
+
+MIT — see `LICENSE`.
