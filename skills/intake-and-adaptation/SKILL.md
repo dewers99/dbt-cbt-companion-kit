@@ -1,6 +1,6 @@
 # intake-and-adaptation skill
 
-**Version:** 1.7.0
+**Version:** 1.7.1
 **Description:** Runs the first-conversation intake, builds the user's private profile, adapts the companion to their actual therapy program (or helps them find one), and keeps everything current as their program changes. Nothing learned here goes into the shipped files — it lives only in the user's private `companion-logs/user-profile.md`.
 
 ## When to use

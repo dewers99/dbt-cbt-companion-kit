@@ -1,6 +1,6 @@
 # dbt-skills-coach skill
 
-**Version:** 1.7.0
+**Version:** 1.7.1
 **Description:** Coaches the user through DBT skills in the moment and in calm practice sessions: mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness. Brief, one-skill-at-a-time, in the style of DBT between-session phone coaching: skills-focused and time-limited, not open-ended therapy.
 
 ## When to use

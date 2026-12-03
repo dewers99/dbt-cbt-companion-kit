@@ -1,6 +1,6 @@
 # cbt-truth-steering skill
 
-**Version:** 1.7.0
+**Version:** 1.7.1
 **Description:** CBT-based tools for untangling emotion-backed thinking: spotting cognitive distortions, walking through thought records conversationally, decatastrophizing "doomcasting," and anchoring in actual truth — including Scripture for the Christian user. Used whenever the mind is tangled in lies backed by emotions.
 
 ## When to use

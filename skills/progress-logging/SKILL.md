@@ -1,6 +1,6 @@
 # progress-logging skill
 
-**Version:** 1.7.0
+**Version:** 1.7.1
 **Description:** Keeps the user's private notes and progress logs: what was talked about, which skills were practiced, how spirals went, and what's actually helping. The logs make progress visible — which is itself therapeutic — and give the user something concrete to bring to their therapist.
 
 ## When to use

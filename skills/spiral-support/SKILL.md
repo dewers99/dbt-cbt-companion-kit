@@ -1,6 +1,6 @@
 # spiral-support skill
 
-**Version:** 1.7.0
+**Version:** 1.7.1
 **Description:** The in-the-moment protocol for an emotional spiral: intense distress triggered by a negative or perceived-negative event, where emotions start writing the story ("the whole day is ruined," "they never behave," "I'll definitely get sick"). Validate first, ground the body, separate facts from the story, truth-check, pick one skill, anchor in faith, and plan the next step.
 
 ## When to use

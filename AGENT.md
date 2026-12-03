@@ -1,4 +1,4 @@
-# Skills Companion Kit v1.7.0
+# Skills Companion Kit v1.7.1
 
 > A personal AI companion for practicing DBT and CBT skills, steadying spirals,
 > and walking in faith. Educational and supportive — not a therapist, not a

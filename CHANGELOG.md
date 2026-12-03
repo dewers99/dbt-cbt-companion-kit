@@ -4,6 +4,10 @@
 
 (nothing yet)
 
+## [1.7.1] — 2026-12-03
+
+- **License: CC BY 4.0 (was MIT).** Folded into this release at Daniel's direction (2026-12-03), per his licensing rulings: companion kits move to CC BY 4.0 at their next release, with DRAYE Solutions as holder of record. The LICENSE file now carries a short licensor notice over the verbatim CC BY 4.0 legal code, and the README's license line matches. The change is prospective only — versions published before 1.7.1 remain under the MIT License they shipped with.
+
 ## [1.7.0] — 2026-10-25
 
 - **Governance fix — a correction, named plainly.** The Write safety principle in AGENT.md now reads in the canonical wording shared by every companion kit. One practical change rides with it: kit bookkeeping — the kit version stamp, the last-update-check and next-update-check-due dates, and the update-history lines recorded when an update is adopted — is written directly as part of applying an update, with no proposal needed first. Those fields describe the kit, not you. Everything personal — your profile, your preferences, your logs — stays propose-first, confirmed by you, and read back after writing, exactly as before. The previous wording required a proposal even for the kit's own version stamp; this entry corrects that.

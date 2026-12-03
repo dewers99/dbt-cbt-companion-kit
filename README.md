@@ -117,4 +117,4 @@ again. The form: https://tally.so/r/rjXvON
 
 ## License
 
-MIT — see `LICENSE`.
+CC BY 4.0 — see `LICENSE`.
