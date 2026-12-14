@@ -26,6 +26,52 @@ can't — without real persistence it says so plainly. No fake promises, ever.
 
 ---
 
+## Which setup are you getting? Three honest levels
+
+Platforms differ in one thing that matters: whether your companion can
+keep its own files. That decides what the kit can promise you. Find your
+tool in one of these three levels — the per-platform guides below say
+which one you're in.
+
+**Keeps its own files** — Muse AI, Cursor / coding agents, Claude Code.
+Your companion reads and writes real files you own, so your profile and logs stay current,
+the pending list can be checked by the kit's own script, and scheduled
+checks can leave a stamp you can audit. This is the full kit.
+
+**Remembers you; you keep the files** — ChatGPT (Projects), Claude
+(Projects and Cowork), Google Gemini (skills), Microsoft Copilot. Your
+companion keeps its persona and remembers you between chats, and most
+of these tools can now run a scheduled prompt — but it cannot write
+your profile and logs itself. You carry the files: it hands you updated text, you save
+it. A scheduled run can remind; it cannot file, stamp, or enforce. It
+is a trigger, not a guarantee.
+
+**Session by session** — any other tool, or paste-in use anywhere. The
+companion works fully inside the conversation; continuity is what you
+bring back next time. Nothing is promised between sessions, and the
+companion will say so plainly.
+
+**The honest promise, on every level:** the kit's rules of conduct are
+the same everywhere. What changes is bookkeeping. Where files are
+writable, follow-ups, update checks, and stamps are mechanical and
+auditable. Where they aren't, the same jobs run on a pending list
+checked at calm moments, and the companion never pretends a save, a
+check, or a reminder happened when it didn't.
+
+**Follow-ups and checks run on a pending list.** Anything waiting on a
+calm moment — a follow-up question, an unanswered offer, the next
+update check, the feedback offer — goes on one pending list with a due
+date. At a calm contact, due items surface as one line total, at most
+twice per item, then they rest. Where your tool can run code, the
+included `scripts/pending.py` (standalone, no account, nothing to
+install beyond Python 3) scans the list and stamps update checks, so
+they don't depend on the companion remembering to look. Where it
+can't, the companion checks the list itself at calm moments. A
+scheduled task, where your tool offers one, is a welcome nudge to run
+that check — the pending list is the check.
+
+---
+
 ## Muse AI (recommended)
 
 Muse is Meta's personal AI agent. Because it has a full computer of its own,
@@ -82,7 +128,7 @@ If your plan doesn't support Projects, start a regular chat, attach
 `AGENT.md` and the skill files, and ask it to start intake — but know the
 companion won't remember your profile between chats without a Project.
 
-**Honest limits:** A Project keeps the kit's files and instructions together across chats; without one, the companion won't remember your profile between chats. What ChatGPT can store still depends on your plan and version — check OpenAI's docs, or ask the companion what it can actually keep.
+**Honest limits:** A Project keeps the kit's files and instructions together across chats; without one, the companion won't remember your profile between chats. Project files are read-side: the companion can't write your profile or logs back into the project, so updated text is yours to save. ChatGPT's scheduled tasks can run a weekly prompt, but a task created inside a project can't read that project's files — a scheduled run can remind you a check is due; it cannot file or stamp anything. What ChatGPT can store still depends on your plan and version — check OpenAI's docs, or ask the companion what it can actually keep.
 
 ---
 
@@ -96,15 +142,23 @@ The web version works at claude.ai. Learn more:
 
 **Set up the companion:**
 
+Claude splits by surface. **Classic Projects** (the steps below) keep
+the kit's instructions and knowledge read-side. **Cowork** (paid plans)
+adds scheduled tasks and account files. **Claude Code** works in a real
+folder on your computer — that setup keeps its own files, like Cursor
+below.
+
 1. Create a new **Project** and name it "DBT Companion".
 2. Paste the contents of `AGENT.md` as the project's custom instructions.
 3. Upload the five `skills/*/SKILL.md` files to the project's knowledge.
 4. Start a new chat in the project and say: *"Start intake with me."*
 
-**Honest limits:** Project knowledge persists across conversations, but each
-conversation still has a context limit — long threads can drop earlier
-details. Uploaded files live with the project; check your tool's docs for the
-current limits.
+**Honest limits:** In classic Projects, knowledge persists across
+conversations but the companion can't write your profile or logs back;
+each conversation still has a context limit, and long threads can drop
+earlier details. Whether Cowork can write back into the same files your
+chats read depends on your surface and plan — check your tool's docs,
+and believe a save only when you can see the file.
 
 ---
 
@@ -118,14 +172,27 @@ web at gemini.google. Learn more:
 
 **Set up the companion:**
 
-1. Create a new **Gem** and name it "DBT Companion".
-2. Paste the contents of `AGENT.md` as the Gem's instructions.
-3. Upload the five `skills/*/SKILL.md` files as the Gem's knowledge.
-4. Open the Gem and say: *"Start intake with me."*
+1. Create a new **skill** and name it "DBT Companion".
+2. Put the contents of `AGENT.md` in the skill's instructions.
+3. Add the five `skills/*/SKILL.md` files to the skill — plain files,
+   within Gemini's documented limits (skill files up to 100 MB;
+   archives and GitHub files aren't supported, so add the files
+   themselves, not a ZIP or a repo link).
+4. Invoke it by name (`/name`) and say: *"Start intake with me."*
+   Skills can also auto-apply when a conversation matches and are
+   stackable alongside other skills.
 
-**Honest limits:** A Gem keeps its instructions across sessions, but file
-handling and long-term storage vary by version and surface (app vs. web).
-Check your tool's docs — or ask the companion what it can actually save.
+**Already installed as a Gem?** Google is retiring Gems: on personal
+accounts they're read-only now and are removed December 17, 2026,
+auto-transitioning to skills. When yours transitions, check the resulting
+skill still carries the kit's instructions and files — if anything's
+missing, add it back from your kit download.
+
+**Honest limits:** The skill keeps its instructions across sessions, but
+its files are user-managed: the companion cannot write your profile or
+logs into the skill, so updated text is yours to save. Gemini's
+scheduled prompts can remind you a check is due; they cannot file or
+stamp anything.
 
 ---
 
@@ -142,10 +209,16 @@ Check your tool's docs — or ask the companion what it can actually save.
 2. Attach `AGENT.md` and the `skills/` files to the chat.
 3. Send: *"Install this companion kit and start intake with me."*
 
-Copilot chats don't keep a standing persona the way Projects do, so repeat
-the attachment step at the start of each new companion conversation.
+Copilot now keeps **custom instructions and saved memories on personal
+accounts**: put the kit's standing instructions in custom instructions
+where your surface allows, and attach `AGENT.md` plus the skills for the
+full library. Scheduled tasks are rolling out to personal accounts
+(plan-dependent) and can nudge a weekly check.
 
-**Honest limits:** Copilot keeps no standing persona between conversations, so the kit is re-attached each time — and whether anything can be saved between chats depends on the surface you're using. The companion will say plainly if it can't save something, rather than pretend.
+**Honest limits:** Memory remembers you; it is not a filing system.
+Copilot still can't write your profile or logs — updated text is yours
+to save, and the pending list lives with you. The companion will say
+plainly if it can't save something, rather than pretend.
 
 ---
 
@@ -194,14 +267,18 @@ It doesn't ask about updates at intake — the first check happens on its own
 one week after install, and only if something is actually new does it mention
 it and ask your preferences.
 
-- **Muse:** the companion can check in the background — first check one week
-  after install, then weekly or monthly, your choice. If an update is found,
-  it mentions it at the start of a calm conversation (never during a hard
-  moment), gives a one-line plain-language summary of what changed, and offers
+- **How the check fires:** the due date lives on the pending list.
+  Where your tool offers scheduled tasks (Muse, ChatGPT, Claude on
+  paid plans, Gemini, Copilot as it rolls out), one weekly task can
+  nudge the check; everywhere else it surfaces at the start of a calm
+  conversation — never during a hard moment. A scheduled run is a
+  reminder, not enforcement: the pending list is the check.
+- **Silent when there's nothing new:** a check that finds no update
+  stays silent and stamps the profile where files are writable; where
+  they aren't, the companion hands you the stamp line to keep. If an
+  update is found, it mentions it at the start of a calm conversation,
+  gives a one-line plain-language summary of what changed, and offers
   the full details if you want them.
-- **Other AI tools:** the companion checks opportunistically when a calm
-  conversation starts, at most weekly — same gentle wording, same one-decision-
-  at-a-time approach.
 - **Your call, always:** the first time an update is found, it asks whether to
   apply future updates automatically and whether to keep checking (weekly,
   monthly, or off). Saying no ends the subject until you bring it up again.
