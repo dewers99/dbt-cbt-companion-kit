@@ -115,6 +115,15 @@ short anonymous feedback form — a few questions that help improve the kit
 for everyone. Skippable, never nagging; "no thanks" means it never asks
 again. The form: https://tally.so/r/rjXvON
 
+## More companion kits
+
+This kit is one of a family of DRAYE Solutions companion kits —
+portable text-file kits you install into the AI tool of your choice:
+
+- [Home Chef Companion Kit](https://github.com/dewers99/home-chef-companion-kit) — a personal sous-chef for recipes, pantry, and meal planning.
+- [Home Teaching Companion Kit](https://github.com/dewers99/home-teaching-companion-kit) — a teaching partner for homeschool parents.
+- [Keepsake Companion Kit](https://github.com/dewers99/keepsake-companion-kit) — a keeper for your life journal, memories, and anniversaries.
+
 ## License
 
 CC BY 4.0 — see `LICENSE`.
