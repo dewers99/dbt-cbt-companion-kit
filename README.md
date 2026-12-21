@@ -1,4 +1,4 @@
-# Skills Companion Kit
+# DBT/CBT Skills Companion Kit
 
 A portable, faith-first AI companion for practicing **DBT and CBT skills**,
 steadying emotional **spirals**, and walking in faith between therapy sessions.
